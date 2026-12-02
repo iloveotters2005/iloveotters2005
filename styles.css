@@ -1,0 +1,149 @@
+body {
+	font-family: Times;
+	background-color: darkred;
+}
+
+
+h1 {
+	background-color: white;
+	color: black;
+	text-align: center;
+	font-size: 485%;
+	word-spacing: 1em;
+	border: 8px solid;
+	width: 380px; 
+	height: 260px;
+}
+
+h2 {
+	background-color: floralwhite;
+	color: black;
+	text-align: center;
+	font-size: 400%;
+	border: 8px solid;
+	width: 480px; 
+	height: 245px;
+	margin-right: auto;
+	margin-left: -9%;
+}
+	
+h3 {
+	background-color: floralwhite;
+	color: black;
+	text-align: center;
+	font-size: 400%;
+	border: 8px solid;
+	width: 390px; 
+	height: 230px;
+	margin-right: auto;
+	margin-left: -9%;
+}
+
+h4 {
+	background-color: floralwhite;
+	color: black;
+	text-align: center;
+	font-size: 400%;
+	border: 8px solid;
+	width: 390px; 
+	height: 190px;
+	margin-right: auto;
+	margin-left: -3%;
+}
+
+.centering {
+	width: 400px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+li {
+	display: inline-block;
+	margin: 10px;
+	list-style: none;
+}
+
+a {
+	color: white;
+}
+
+
+a:link {
+	color: white;
+	text-decoration: none;
+}
+
+
+a:hover {
+	color: white;
+	text-decoration: underline overline;
+}
+
+
+.one {
+	background-color: white;
+	color: black;
+	line-height: 2em;
+	border: 8px outset black;
+	padding: 5px;
+	width: 130%;
+	height: 8em;
+	margin-right: auto;
+	margin-left: -15%;
+
+}
+.two {
+	background-color: floralwhite;
+	color: black;
+	line-height: 2em;
+	border: 5px dotted black;
+	padding: 5px;
+	width: 19em;
+	height: 20em;
+	margin-right: auto;
+	margin-left: 13%;
+
+}
+.three {
+	background-color: floralwhite;
+	color: black;
+	line-height: 2em;
+	border: 5px solid black;
+	padding: 5px;
+	width: 35em;
+	height: 15em;
+	margin-right: auto;
+	margin-left: -27%;
+}
+
+.four {
+	background-color: floralwhite;
+	color: black;
+	line-height: 2em;
+	border: 5px solid black;
+	padding: 5px;
+	width: 35em;
+	height: 10em;
+	margin-right: auto;
+	margin-left: -20%;
+}
+
+.image img {
+	width: 435px;
+	height: 400px;
+	
+}
+
+.image2 img {
+	width: 36em;
+	height: 18em;
+	margin-right: auto;
+	margin-left: -27%;
+}
+
+hr {
+	border: none;
+	border-top: 3px dashed white;
+	height: 0px;
+	width: 430px;
+}
